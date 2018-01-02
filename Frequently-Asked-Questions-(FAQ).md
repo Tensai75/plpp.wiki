@@ -1,4 +1,3 @@
-# Frequently Asked Questions
 ### After installing and setting up the script the index page only shows a blank screen?
 Please go to the settings.php and check whether your libraries show up in the "Libraries" settings under "Excluded libraries". You probably have selected all libraries:
 
